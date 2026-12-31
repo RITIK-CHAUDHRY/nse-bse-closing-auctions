@@ -1,0 +1,62 @@
+# Exchange inputs, derived panels and local working files
+/data/*
+!/data/manifest.csv
+/outputs/
+/results/*
+!/results/Table1.csv
+!/results/Table2.csv
+!/results/Table3.csv
+!/results/Figure1.png
+!/results/Figure2.png
+/research_records/
+/Exchange_data/
+*.eps
+/raw/
+/coverage/
+*.parquet
+*.feather
+*.zip
+*.tar.gz
+*.log
+
+# Manuscript drafts, source papers and submission material
+/paper/
+/papers/
+/manuscript/
+*.pdf
+*.docx
+*.doc
+*.rtf
+~$*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+build/
+dist/
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.netrc
+cookies*.txt
+credentials*.json
+secrets*.json
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

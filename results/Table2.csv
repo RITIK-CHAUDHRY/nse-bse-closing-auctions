@@ -1,0 +1,5 @@
+Target,NSE close,BSE close,MSE gap,95% interval
+NSE opening,80.59,82.84,368,"[135, 593]"
+BSE opening,84.00,89.03,870,"[610, 1129]"
+Both openings,82.31,85.99,619,"[373, 857]"
+Next session VWAP,169.78,169.88,33,"[-470, 549]"

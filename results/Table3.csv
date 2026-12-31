@@ -1,0 +1,6 @@
+Model comparison,Base,New,Gain (%),95% interval
+Constant to gap,78.758,78.088,1.694,"[0.109, 3.610]"
+Zero to gap,78.646,78.088,1.416,"[-0.653, 3.642]"
+Zero to auction,78.646,76.705,4.876,"[1.507, 8.675]"
+Auction to both,76.705,76.720,-0.040,"[-0.147, 0.049]"
+Auction to both (90),73.885,73.904,-0.051,"[-0.136, 0.023]"
